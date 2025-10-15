@@ -1,0 +1,7 @@
+data/*
+archive/*
+figures and tables/flowchart*
+00_extract_data/file_map_list.RDS
+.Rproj.user/*
+results/01_facility_births/infacility_births_modelled_draws.csv 
+00_extract_data/file_map_list.RDS

@@ -1,0 +1,21 @@
+"","iso","variable","Central estimate
+binomial model
+with ANC-RT","Simulation-level
+binomial model
+with ANC-RT","Simulation-level
+beta-binomial model
+with ANC-RT","Simulation-level
+beta-binomial model
+with ANC-RT and HIV ascertainment"
+"1","MWI","rel_sd",0.07,0.02,0.03,0.02
+"2","MWI","implaus",5,0,2,1
+"3","MWI","PPI: anc",0.833333333333333,0.333333333333333,1,1
+"4","MWI","PPI: pvt",NA,NA,NA,1
+"5","SLE","rel_sd",0.11,0.01,0.06,0.05
+"6","SLE","implaus",2,0,1,2
+"7","SLE","PPI: anc",1,0.25,1,1
+"8","SLE","PPI: pvt",NA,NA,NA,1
+"9","BDI","rel_sd",0.1,0.01,0.21,0.05
+"10","BDI","implaus",6,4,10,0
+"11","BDI","PPI: anc",0.2,0,1,1
+"12","BDI","PPI: pvt",NA,NA,NA,0.666666666666667

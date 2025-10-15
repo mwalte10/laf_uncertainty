@@ -1,0 +1,18 @@
+"","iso","variable","Central estimate
+binomial model
+with ANC-RT","Simulation-level
+binomial model
+with ANC-RT","Simulation-level
+beta-binomial model
+with ANC-RT","Simulation-level
+beta-binomial model
+with ANC-RT and HIV ascertainment"
+"1","MWI","post.laf","0.93 (0.93, 0.93)","0.92 (0.8, 1)","0.92 (0.8, 1)","0.93 (0.8, 1)"
+"2","MWI","post.rho.anc",NA,NA,"-8.31 (-9.19, -7.26)","-8.39 (-9.19, -7.42)"
+"3","MWI","post.rho.optb",NA,NA,NA,"-1 (-1.89, 0.24)"
+"4","SLE","post.laf","1.33 (1.31, 1.34)","1.33 (1.1, 1.6)","1.34 (1.07, 1.69)","1.27 (1.05, 1.57)"
+"5","SLE","post.rho.anc",NA,NA,"-8.63 (-10.15, -6.06)","-8.63 (-10.15, -6.38)"
+"6","SLE","post.rho.optb",NA,NA,NA,"-3.33 (-5.26, -0.76)"
+"7","BDI","post.laf","0.69 (0.69, 0.7)","0.7 (0.58, 0.81)","0.75 (0.49, 1.01)","0.87 (0.73, 1.02)"
+"8","BDI","post.rho.anc",NA,NA,"-6.46 (-7.59, -4.86)","-6.22 (-7.31, -4.78)"
+"9","BDI","post.rho.optb",NA,NA,NA,"-5.66 (-11.68, -0.92)"
